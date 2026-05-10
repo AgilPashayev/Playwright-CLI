@@ -1,0 +1,31 @@
+{
+    "name": "playwright_cli",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "playwright test",
+        "test:headed": "playwright test --headed",
+        "test:debug": "playwright test --debug",
+        "test:slow": "playwright test --slowMo=1000",
+        "test:report": "playwright show-report",
+        "test:ui": "playwright test --ui",
+        "test:all-browsers": "playwright test --browser=all",
+        "test:chromium": "playwright test --project=chromium",
+        "test:firefox": "playwright test --project=firefox",
+        "test:webkit": "playwright test --project=webkit",
+        "test:smoke": "playwright test --grep=@smoke",
+        "test:trace": "playwright test --trace=on",
+        "test:video": "playwright test --video=on",
+        "install:browsers": "playwright install",
+        "install:deps": "playwright install-deps",
+        "codegen": "playwright codegen https://codemify-demo-app.vercel.app/demo-app"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@playwright/test": "^1.58.2",
+        "@types/node": "^25.5.0"
+    }
+}
